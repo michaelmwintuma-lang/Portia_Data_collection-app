@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #fdf3f2;
+  --color-brand-100: #fbe4e3;
+  --color-brand-200: #f6cdcb;
+  --color-brand-600: #bd3b35;
+  --color-brand-700: #a3302b;
+  --color-brand-800: #872824;
+  --color-surface-muted: #f4f6f8;
+}
+
+@layer base {
+  body {
+    background-color: #f4f6f8;
+    color: #0f172a;
+    font-family: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: #bd3b35;
+  }
+}
