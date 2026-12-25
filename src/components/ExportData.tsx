@@ -78,7 +78,7 @@ export const ExportData: React.FC<ExportDataProps> = ({ dataset }) => {
               </button>
               <button
                 onClick={() => exportSheet(ex.rows, ex.name, 'xlsx')}
-                className="inline-flex items-center gap-1 rounded-lg bg-emerald-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-emerald-800"
+                className="inline-flex min-h-10 items-center gap-1 rounded-md bg-[#bd3b35] px-3 py-1.5 text-xs font-semibold text-white hover:bg-[#a3302b] active:scale-[0.98] transition-all cursor-pointer"
               >
                 <FileSpreadsheet className="w-3.5 h-3.5" />
                 Excel

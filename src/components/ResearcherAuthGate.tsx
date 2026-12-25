@@ -78,7 +78,7 @@ export const ResearcherAuthGate: React.FC<ResearcherAuthGateProps> = ({ children
         <button
           type="submit"
           disabled={loading}
-          className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 hover:bg-emerald-800 text-white font-semibold text-sm py-2.5"
+          className="w-full min-h-11 inline-flex items-center justify-center gap-2 rounded-md bg-[#bd3b35] hover:bg-[#a3302b] active:scale-[0.98] text-white font-semibold text-sm py-2.5 transition-all cursor-pointer disabled:opacity-50"
         >
           {loading && <Loader2 className="w-4 h-4 animate-spin" />}
           Unlock Research Data

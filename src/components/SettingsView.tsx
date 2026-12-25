@@ -59,7 +59,7 @@ export const SettingsView: React.FC = () => {
           <button
             type="button"
             onClick={handleSave}
-            className="rounded-xl bg-slate-900 text-white px-4 py-2 text-sm font-semibold hover:bg-emerald-800"
+            className="min-h-10 rounded-md bg-[#bd3b35] text-white px-4 py-2 text-sm font-semibold hover:bg-[#a3302b] active:scale-[0.98] transition-all cursor-pointer"
           >
             Save Settings
           </button>
