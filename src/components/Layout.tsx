@@ -24,7 +24,7 @@ export const Layout: React.FC<LayoutProps> = ({ currentView, onNavigate, childre
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#f4f6f8] text-slate-900">
+    <div className="min-h-screen flex flex-col bg-[#f4f6f8] text-slate-900 overflow-x-hidden w-full">
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-[#bd3b35] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg"
@@ -70,7 +70,7 @@ export const Layout: React.FC<LayoutProps> = ({ currentView, onNavigate, childre
         </div>
       </header>
 
-      <main id="main-content" className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8">
+      <main id="main-content" className="flex-1 max-w-6xl w-full min-w-0 mx-auto px-4 sm:px-6 py-6 sm:py-8">
         {currentView !== 'home' && (
           <div className="mb-5">
             <button
