@@ -32,11 +32,14 @@ const DEFAULT_GAS_URL =
   'https://script.google.com/macros/s/AKfycby_-Dt_xukaLBWEis_yQtEGjG2Cxl6R9s5IHh_xxjzj8qQ1ibJEFfU4o5E42urRUaCM/exec';
 
 export function getGasUrl(): string {
-  return localStorage.getItem(STORAGE_KEYS.GAS_URL) || import.meta.env.VITE_GAS_WEBAPP_URL || DEFAULT_GAS_URL;
+  const raw = localStorage.getItem(STORAGE_KEYS.GAS_URL) || import.meta.env.VITE_GAS_WEBAPP_URL || DEFAULT_GAS_URL;
+  return raw.startsWith('http://') ? raw.replace('http://', 'https://') : raw;
 }
 
 export function setGasUrl(url: string): void {
-  localStorage.setItem(STORAGE_KEYS.GAS_URL, url.trim());
+  const trimmed = url.trim();
+  const secured = trimmed.startsWith('http://') ? trimmed.replace('http://', 'https://') : trimmed;
+  localStorage.setItem(STORAGE_KEYS.GAS_URL, secured);
 }
 
 export function isLocalTestMode(): boolean {
