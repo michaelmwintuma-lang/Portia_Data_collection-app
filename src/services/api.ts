@@ -28,8 +28,11 @@ const EMPTY_DATASET: AppDataset = {
   auditLog: [],
 };
 
+const DEFAULT_GAS_URL =
+  'https://script.google.com/macros/s/AKfycby_-Dt_xukaLBWEis_yQtEGjG2Cxl6R9s5IHh_xxjzj8qQ1ibJEFfU4o5E42urRUaCM/exec';
+
 export function getGasUrl(): string {
-  return localStorage.getItem(STORAGE_KEYS.GAS_URL) || import.meta.env.VITE_GAS_WEBAPP_URL || '';
+  return localStorage.getItem(STORAGE_KEYS.GAS_URL) || import.meta.env.VITE_GAS_WEBAPP_URL || DEFAULT_GAS_URL;
 }
 
 export function setGasUrl(url: string): void {
